@@ -2,6 +2,10 @@
 
 Each subdirectory is a Cursor plugin with its own `assets/logo.svg` and one MCP server.
 
+`plugin.json` / marketplace `logo` must be the relative path (`assets/logo.svg` or
+`<plugin>/assets/logo.svg`). Cursor 3.34+ does not render jsDelivr CDN logo URLs
+even when the CDN returns HTTP 200.
+
 ## Install (icons visible)
 
 Local `~/.cursor/plugins/local` **does not render** logos
@@ -9,7 +13,7 @@ Local `~/.cursor/plugins/local` **does not render** logos
 Install from GitHub marketplace instead:
 
 ```text
-/add-plugin https://github.com/ivanlark2000/workbench-mcp
+/add-plugin https://github.com/ivanlark2000/workbench-mcp-plugins
 ```
 
 Or Dashboard → Plugins → Team Marketplaces → Import from Repo.

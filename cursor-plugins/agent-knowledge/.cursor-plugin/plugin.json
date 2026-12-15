@@ -12,6 +12,6 @@
     "rag",
     "kb"
   ],
-  "logo": "https://cdn.jsdelivr.net/gh/ivanlark2000/workbench-mcp-icons@master/agent-knowledge/logo.svg",
+  "logo": "assets/logo.svg",
   "mcpServers": "./mcp.json"
 }

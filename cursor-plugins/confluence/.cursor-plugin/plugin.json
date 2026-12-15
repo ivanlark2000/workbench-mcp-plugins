@@ -11,6 +11,6 @@
     "workbench",
     "confluence"
   ],
-  "logo": "https://cdn.jsdelivr.net/gh/ivanlark2000/workbench-mcp-icons@master/confluence/logo.svg",
+  "logo": "assets/logo.svg",
   "mcpServers": "./mcp.json"
 }
